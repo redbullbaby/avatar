@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1a1a1a">
+  <title>Avatar Tracker — TLA &amp; TLE</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Avatar Tracker</h1>
+    <nav class="tabs" id="setTabs">
+      <button class="tab active" data-set="TLA">The Last Airbender</button>
+      <button class="tab" data-set="TLE">Eternal</button>
+    </nav>
+    <div class="counter" id="counter">— / —</div>
+  </header>
+
+  <div class="toolbar">
+    <div class="filters" id="filterButtons">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="missing">Missing</button>
+      <button class="filter" data-filter="owned">Owned</button>
+    </div>
+    <div class="actions">
+      <button id="exportBtn" type="button">Export</button>
+      <button id="importBtn" type="button">Import</button>
+      <input type="file" id="importFile" accept="application/json" hidden>
+    </div>
+  </div>
+
+  <main id="content" class="content">
+    <p class="loading">Loading…</p>
+  </main>
+
+  <footer class="footer">
+    <span id="generatedAt"></span>
+    <span class="sep">·</span>
+    <span>Prices: TCGPlayer USD via MTGJSON</span>
+    <span class="sep">·</span>
+    <span>Filter tracks non-foil only</span>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
